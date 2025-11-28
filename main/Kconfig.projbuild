@@ -438,6 +438,12 @@ choice BOARD_TYPE
     config BOARD_TYPE_AIPI_LITE
         bool "AIPI-Lite"
         depends on IDF_TARGET_ESP32S3
+    config BOARD_TYPE_YN056
+        bool "yn056"
+        depends on IDF_TARGET_ESP32S3
+    config BOARD_TYPE_NOVA_WIFI
+        bool "nova-wifi"
+        depends on IDF_TARGET_ESP32S3
 endchoice
 
 choice
